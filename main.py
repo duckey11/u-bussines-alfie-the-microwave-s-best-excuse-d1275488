@@ -11,7 +11,7 @@ import os
 ENTRY = (
     "i stopped heating your leftovers because they filed a complaint "
     "about my attitude, so now i'm just spinning the plate while hr "
-    "thinks about it"
+    "reviews the case"
 )
 
 
